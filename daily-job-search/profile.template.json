@@ -1,0 +1,36 @@
+{
+  "name": "YOUR_NAME",
+  "background": "简述你的职业背景、技能、语言能力（供 AI 写 Top5 推荐理由时参考）",
+  "strengths": [
+    "你的核心优势1",
+    "你的核心优势2",
+    "你的核心优势3",
+    "求职目标：你想找什么类型的角色"
+  ],
+  "_comment_strengths": "AI 写 Top5 理由时从这里挑最匹配的优势，首次使用时 Agent 会通过对话帮你填写",
+
+  "report_title": "每日职位搜索报告",
+  "subtitle": "{directions} · {location} + Remote · {preferred_icon}=有{preferred_label}业务 · 🆕=今日新增",
+
+  "directions": [],
+  "_comment_directions": "由 Agent 根据你的职业方向自动填充，每个方向生成独立 Excel sheet",
+
+  "categories": [],
+  "_comment_categories": "由 Agent 根据你的 directions 自动生成分类规则，支持 patterns/match_all/patterns_regex/default",
+
+  "preferred_companies": {
+    "label": "偏好公司标签",
+    "icon": "⭐",
+    "field_name": "preferred",
+    "keywords": [],
+    "_comment": "由 Agent 根据你的偏好填充，公司名包含任一 keyword 即标注"
+  },
+
+  "priority": {
+    "preferred_company": 100,
+    "title_bonuses": [],
+    "category_bonuses": {},
+    "new_job": 20,
+    "_comment": "Top5 排序权重，由 Agent 根据你的求职偏好配置"
+  }
+}

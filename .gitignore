@@ -1,0 +1,13 @@
+tmp/
+.DS_Store
+__pycache__/
+*.pyc
+*.xlsx
+~$*
+.claude/*
+!.claude/skills/
+findings.md
+progress.md
+task_plan.md
+profile.json
+keywords.json

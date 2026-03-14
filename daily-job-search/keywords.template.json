@@ -1,0 +1,20 @@
+{
+  "location": "sydney",
+  "_location_options": "sydney | melbourne | brisbane | perth | adelaide | canberra | hobart | darwin | gold coast | newcastle",
+
+  "directions": {
+    "direction1": {
+      "common": [
+        "job title keyword 1",
+        "job title keyword 2"
+      ],
+      "platform": {
+        "seek": [],
+        "jora": [],
+        "indeed": [],
+        "linkedin": []
+      },
+      "_comment": "common: 所有平台通用关键词; platform: 某平台专有关键词"
+    }
+  }
+}
